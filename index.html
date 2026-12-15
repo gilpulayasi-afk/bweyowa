@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bweyowa Heritage Foundation Inc. | Preserving Kiriwina & Milne Bay Culture</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="description" content="Bweyowa Heritage Foundation Inc. - Preserving Trobriand Islands cultural heritage, traditional navigation, woodcarving arts, Kilivila language, and sustainable community development in Papua New Guinea.">
+    <meta name="keywords" content="Bweyowa Heritage Foundation, Trobriand Islands, Kiriwina, Milne Bay, Papua New Guinea, Kula Ring, Yam Festival, Cultural Preservation, PNG Heritage">
+    <meta name="author" content="Bweyowa Heritage Foundation Inc.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://placehold.co/32x32/134e4a/f59e0b?text=BHF">
+    
+    <!-- Google Fonts: Inter & Merriweather for Cultural Elegance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 3.3.7 & FontAwesome 4.7.0 (Cleaned & Bug-Free) -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+      /* ==========================================================================
+         BWEYOWA HERITAGE FOUNDATION INC. - EARTHY CULTURAL DESIGN SYSTEM
+         Palette:
+           - Deep Lagoon / Forest Teal: #134e4a (Primary)
+           - Rich Charcoal / Ebony Wood: #1c1917 (Dark Footer / Text)
+           - Warm Terracotta / Clay:     #b45309 (Accent)
+           - Woven Pandanus / Sand:      #faf8f5 (Light Section Background)
+         ========================================================================== */
+      
+      :root {
+        --primary-teal: #134e4a;
+        --primary-dark: #0f3d3a;
+        --accent-terracotta: #b45309;
+        --accent-gold: #d97706;
+        --bg-sand: #faf8f5;
+        --bg-warm-gray: #f3efe8;
+        --text-dark: #1c1917;
+        --text-muted: #57534e;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        color: var(--text-muted);
+        background-color: #ffffff;
+        padding-top: 72px;
+        overflow-x: hidden;
+        line-height: 1.65;
+      }
+
+      h1, h2, h3, .navbar-brand h4 {
+        font-family: 'Merriweather', Georgia, serif;
+      }
+
+      /* Navigation Bar */
+      .custom-navbar {
+        background-color: #ffffff;
+        border: none;
+        border-bottom: 3px solid var(--accent-terracotta);
+        margin-bottom: 0;
+        box-shadow: 0 4px 12px rgba(28, 25, 23, 0.08);
+        min-height: 72px;
+      }
+
+      .navbar-brand {
+        display: flex;
+        align-items: center;
+        height: 72px;
+        padding: 10px 15px;
+      }
+
+      .logo-img {
+        height: 46px;
+        width: 46px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 2px solid var(--accent-terracotta);
+      }
+
+      .brand-text-wrap {
+        margin-left: 12px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .navbar-brand h4 {
+        margin: 0;
+        color: var(--primary-teal);
+        font-weight: 900;
+        font-size: 16px;
+        line-height: 1.2;
+      }
+
+      .brand-subtext {
+        font-family: 'Inter', sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: var(--accent-terracotta);
+      }
+
+      .navbar-toggle {
+        margin-top: 18px;
+        border-color: var(--primary-teal);
+      }
+
+      .navbar-toggle .icon-bar {
+        background-color: var(--primary-teal);
+      }
+
+      .navbar-nav-first > li > a {
+        padding-top: 26px;
+        padding-bottom: 26px;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 14px;
+        transition: color 0.25s ease;
+      }
+
+      .navbar-nav-first > li > a:hover,
+      .navbar-nav-first > li > a:focus,
+      .navbar-nav-first > li.active > a {
+        color: var(--accent-terracotta) !important;
+        background: transparent !important;
+      }
+
+      /* Hero Banner Section */
+      .hero-banner {
+        min-height: 540px;
+        background-size: cover;
+        background-position: center;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        position: relative;
+      }
+
+      .hero-overlay {
+        background: linear-gradient(115deg, rgba(15, 61, 58, 0.92) 0%, rgba(28, 25, 23, 0.78) 100%);
+        width: 100%;
+        min-height: 540px;
+        display: flex;
+        align-items: center;
+        padding: 80px 0;
+      }
+
+      .hero-kicker {
+        display: inline-block;
+        background: rgba(217, 119, 6, 0.22);
+        border: 1px solid #f59e0b;
+        color: #fde68a;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+      }
+
+      .hero-title {
+        color: #ffffff;
+        font-size: 38px;
+        font-weight: 900;
+        line-height: 1.25;
+        margin-top: 0;
+        margin-bottom: 18px;
+      }
+
+      .hero-desc {
+        font-size: 17px;
+        line-height: 1.7;
+        margin-bottom: 30px;
+        color: #f5f5f4;
+        max-width: 680px;
+      }
+
+      .btn-heritage-primary {
+        background-color: var(--accent-terracotta);
+        color: #ffffff;
+        border: 2px solid var(--accent-terracotta);
+        padding: 12px 26px;
+        font-weight: 700;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        display: inline-block;
+        margin-bottom: 10px;
+      }
+
+      .btn-heritage-primary:hover,
+      .btn-heritage-primary:focus {
+        background-color: #92400e;
+        border-color: #92400e;
+        color: #ffffff;
+        text-decoration: none;
+        transform: translateY(-2px);
+      }
+
+      .btn-heritage-outline {
+        background-color: transparent;
+        color: #ffffff;
+        border: 2px solid #ffffff;
+        padding: 12px 26px;
+        font-weight: 700;
+        border-radius: 6px;
+        margin-left: 10px;
+        margin-bottom: 10px;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      .btn-heritage-outline:hover,
+      .btn-heritage-outline:focus {
+        background-color: #ffffff;
+        color: var(--primary-teal);
+        text-decoration: none;
+      }
+
+      /* General Section Styles */
+      section {
+        padding: 72px 0;
+      }
+
+      .section-sand {
+        background-color: var(--bg-sand);
+      }
+
+      .section-warm {
+        background-color: var(--bg-warm-gray);
+      }
+
+      .section-title {
+        margin-bottom: 45px;
+        text-align: center;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+        font-weight: 900;
+        color: var(--primary-teal);
+        position: relative;
+        padding-bottom: 16px;
+        margin-top: 0;
+      }
+
+      .section-title h2::after {
+        content: '';
+        width: 68px;
+        height: 4px;
+        background: var(--accent-terracotta);
+        border-radius: 2px;
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .section-title small {
+        display: block;
+        font-family: 'Inter', sans-serif;
+        font-size: 15px;
+        font-weight: 400;
+        color: var(--text-muted);
+        margin-top: 12px;
+      }
+
+      /* Core Pillars / Operations Cards */
+      .pillar-card {
+        background: #ffffff;
+        padding: 28px 25px;
+        border-radius: 10px;
+        box-shadow: 0 6px 18px rgba(28, 25, 23, 0.06);
+        margin-bottom: 24px;
+        min-height: 335px;
+        border-top: 4px solid var(--primary-teal);
+        border-left: 4px solid var(--accent-terracotta);
+        transition: transform 0.3s ease;
+      }
+
+      .pillar-card:hover {
+        transform: translateY(-4px);
+      }
+
+      .pillar-number {
+        font-family: 'Merriweather', serif;
+        font-size: 28px;
+        font-weight: 900;
+        color: var(--accent-terracotta);
+        display: block;
+        margin-bottom: 8px;
+      }
+
+      .pillar-card h3 {
+        font-size: 20px;
+        color: var(--text-dark);
+        margin-top: 0;
+        margin-bottom: 14px;
+      }
+
+      .pillar-list {
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 0;
+      }
+
+      .pillar-list li {
+        position: relative;
+        padding-left: 20px;
+        margin-bottom: 8px;
+        font-size: 14px;
+        color: var(--text-muted);
+      }
+
+      .pillar-list li::before {
+        content: '\f0da';
+        font-family: 'FontAwesome';
+        position: absolute;
+        left: 0;
+        color: var(--accent-terracotta);
+      }
+
+      /* Filterable Heritage Gallery */
+      .gallery-filter-btns {
+        margin-bottom: 35px;
+        text-align: center;
+      }
+
+      .gallery-filter-btns .btn {
+        margin: 5px;
+        padding: 8px 18px;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 13px;
+        background: #ffffff;
+        color: var(--primary-teal);
+        border: 1px solid #d6d3d1;
+        transition: all 0.25s ease;
+      }
+
+      .gallery-filter-btns .btn.active,
+      .gallery-filter-btns .btn:hover {
+        background: var(--primary-teal);
+        color: #ffffff;
+        border-color: var(--primary-teal);
+        box-shadow: 0 4px 10px rgba(19, 78, 74, 0.25);
+      }
+
+      .gallery-item {
+        margin-bottom: 30px;
+      }
+
+      .gallery-card {
+        background: #ffffff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 16px rgba(28, 25, 23, 0.08);
+        height: 100%;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .gallery-img-wrapper {
+        position: relative;
+        height: 220px;
+        overflow: hidden;
+        background-color: #e7e5e4;
+      }
+
+      .gallery-img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .gallery-card:hover .gallery-img-wrapper img {
+        transform: scale(1.06);
+      }
+
+      .gallery-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: var(--accent-terracotta);
+        color: #ffffff;
+        padding: 4px 11px;
+        font-size: 11px;
+        font-weight: 700;
+        border-radius: 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .gallery-info {
+        padding: 18px;
+      }
+
+      .gallery-info h4 {
+        font-family: 'Merriweather', serif;
+        font-size: 16px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+        color: var(--text-dark);
+      }
+
+      .gallery-info p {
+        font-size: 13.5px;
+        color: var(--text-muted);
+        margin: 0;
+      }
+
+      /* Programs & Community Initiatives Cards */
+      .program-card {
+        background: #ffffff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 16px rgba(28, 25, 23, 0.08);
+        margin-bottom: 25px;
+      }
+
+      .program-image img {
+        width: 100%;
+        height: 205px;
+        object-fit: cover;
+      }
+
+      .program-detail {
+        padding: 22px;
+        background-color: var(--primary-teal);
+        color: #ffffff;
+        min-height: 145px;
+        border-top: 4px solid var(--accent-gold);
+      }
+
+      .program-detail h4 {
+        font-family: 'Merriweather', serif;
+        color: #ffffff;
+        font-weight: 700;
+        margin-top: 0;
+        margin-bottom: 10px;
+      }
+
+      .program-detail p {
+        color: #e7e5e4;
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+
+      /* About Us Box */
+      .about-card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 32px;
+        box-shadow: 0 6px 18px rgba(28, 25, 23, 0.06);
+        border-left: 6px solid var(--primary-teal);
+      }
+
+      .about-card p {
+        font-size: 16px;
+        line-height: 1.85;
+        color: var(--text-dark);
+        margin-bottom: 16px;
+      }
+
+      .about-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      /* Events & Support Panels */
+      .panel-heritage {
+        border: 1px solid #e7e5e4;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(28, 25, 23, 0.05);
+      }
+
+      .panel-heritage > .panel-heading {
+        background-color: var(--primary-teal);
+        color: #ffffff;
+        border-bottom: 3px solid var(--accent-terracotta);
+        padding: 14px 18px;
+      }
+
+      .panel-heritage-accent > .panel-heading {
+        background-color: var(--accent-terracotta);
+        color: #ffffff;
+        border-bottom: none;
+        padding: 14px 18px;
+      }
+
+      .alert-heritage {
+        background-color: #fef3c7;
+        border-color: #f59e0b;
+        color: #78350f;
+        border-radius: 8px;
+      }
+
+      .table > thead > tr > th {
+        background-color: var(--bg-sand);
+        color: var(--primary-teal);
+        font-weight: 700;
+        border-bottom: 2px solid #d6d3d1;
+      }
+
+      /* Leadership & Board Team */
+      .team-card {
+        background: #ffffff;
+        text-align: center;
+        border-radius: 10px;
+        padding: 25px 20px;
+        box-shadow: 0 4px 14px rgba(28, 25, 23, 0.07);
+        margin-bottom: 24px;
+        border-bottom: 4px solid var(--accent-terracotta);
+      }
+
+      .team-image img {
+        border-radius: 50%;
+        width: 140px;
+        height: 140px;
+        margin: 0 auto 16px auto;
+        object-fit: cover;
+        border: 4px solid var(--bg-warm-gray);
+      }
+
+      .team-card h4 {
+        font-family: 'Merriweather', serif;
+        color: var(--text-dark);
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+
+      .team-role {
+        color: var(--accent-terracotta);
+        font-weight: 600;
+        font-size: 13.5px;
+        margin-bottom: 8px;
+      }
+
+      .team-bio {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 0;
+      }
+
+      /* Footer */
+      footer {
+        background: var(--text-dark);
+        color: #d6d3d1;
+        padding: 55px 0 25px 0;
+        border-top: 4px solid var(--accent-terracotta);
+      }
+
+      footer h4 {
+        color: #ffffff;
+        font-weight: 700;
+        margin-bottom: 18px;
+      }
+
+      footer a {
+        color: #e7e5e4;
+        transition: color 0.2s ease;
+      }
+
+      footer a:hover {
+        color: #f59e0b;
+        text-decoration: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 8px;
+      }
+
+      .contact-list p {
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      .contact-list i.fa {
+        color: #f59e0b;
+        width: 20px;
+        text-align: center;
+        margin-right: 6px;
+      }
+
+      /* Responsive Adjustments */
+      @media (max-width: 767px) {
+        .hero-title {
+          font-size: 28px;
+        }
+        .btn-heritage-outline {
+          margin-left: 0;
+        }
+        .navbar-nav-first > li > a {
+          padding-top: 12px;
+          padding-bottom: 12px;
+        }
+      }
+    </style>
+  </head>
+  
+  <body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="75">
+
+    <!-- FIXED NAVIGATION MENU -->
+    <nav class="navbar custom-navbar navbar-fixed-top" role="navigation">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse" aria-label="Toggle Navigation">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+
+          <a href="#top" class="navbar-brand smoothScroll">
+            <img class="logo-img" src="images/bhf_logo.jpg" alt="Bweyowa Heritage Foundation Inc. Crest" onerror="this.src='https://placehold.co/96x96/134e4a/f59e0b?text=BHF'">
+            <div class="brand-text-wrap">
+              <h4>Bweyowa Heritage Foundation Inc.</h4>
+              <span class="brand-subtext">Kiriwina • Milne Bay • PNG</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- MENU LINKS -->
+        <div class="collapse navbar-collapse navbar-right">
+          <ul class="nav navbar-nav navbar-nav-first">
+            <li class="active"><a href="#top" class="smoothScroll">Home</a></li>
+            <li><a href="#pillars" class="smoothScroll">Core Pillars</a></li>
+            <li><a href="#gallery" class="smoothScroll">Heritage Gallery</a></li>
+            <li><a href="#programs" class="smoothScroll">Programs</a></li>
+            <li><a href="#about" class="smoothScroll">About Us</a></li>
+            <li><a href="#events" class="smoothScroll">Events &amp; Support</a></li>
+            <li><a href="#leadership" class="smoothScroll">Leadership</a></li>
+            <li><a href="#contact" class="smoothScroll">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / HOME SECTION -->
+    <section id="home" style="padding:0;">
+      <div class="hero-banner" style="background-image: url('https://placehold.co/1600x700/134e4a/e7e5e4?text=Bweyowa+Heritage+Foundation+%7C+Trobriand+Islands');">
+        <div class="hero-overlay">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-9 col-sm-12">
+                <span class="hero-kicker">Safeguarding Living Ancestral Traditions</span>
+                <h1 class="hero-title">Preserving Bweyowa Cultural Heritage &amp; Empowering Island Communities</h1>
+                <p class="hero-desc">
+                  Bweyowa Heritage Foundation Inc. champions the preservation of Kiriwina and Trobriand Islands customs, Kilivila oral histories, traditional canoe building, master woodcarving, and sustainable community livelihoods across Milne Bay and Port Moresby.
+                </p>
+                <a href="#programs" class="btn-heritage-primary smoothScroll">Explore Heritage Programs</a>
+                <a href="#gallery" class="btn-heritage-outline smoothScroll">View Cultural Archive</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE PILLARS / OPERATIONS -->
+    <section id="pillars" class="section-sand">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-title">
+              <h2>Foundation Core Pillars
+                <small>Guided by ancestral wisdom, cultural stewardship, and grassroots resilience</small>
+              </h2>
+            </div>
+          </div>
+          
+          <div class="col-md-4 col-sm-6">
+            <div class="pillar-card">
+              <span class="pillar-number">01</span>
+              <h3>Intangible Heritage &amp; Arts</h3>
+              <ul class="pillar-list">
+                <li>Kilivila Language &amp; Oral History Documentation</li>
+                <li>Master Ebony &amp; Kwila Woodcarving Guilds</li>
+                <li>Milamala Harvest Dance &amp; Chant Preservation</li>
+                <li>Traditional Pandanus Weaving &amp; Grass Skirt Craft</li>
+                <li>Sacred Megalith &amp; Cave Site Protection</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6">
+            <div class="pillar-card">
+              <span class="pillar-number">02</span>
+              <h3>Maritime &amp; Kula Traditions</h3>
+              <ul class="pillar-list">
+                <li><strong>Masawa Canoe Craft:</strong> Passing down ancestral outrigger carving &amp; lashing skills to youth.</li>
+                <li><strong>Kula Exchange Heritage:</strong> Archiving ceremonial seafaring routes across Massim islands.</li>
+                <li><strong>Marine Stewardship:</strong> Protecting coral reefs and coastal fisheries around Kiriwina.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-12">
+            <div class="pillar-card">
+              <span class="pillar-number">03</span>
+              <h3>Community &amp; Youth Development</h3>
+              <ul class="pillar-list">
+                <li>Village Cultural Learning Centers &amp; Libraries</li>
+                <li>Food Security &amp; Traditional Yam (Taitu) Agronomy</li>
+                <li>Clean Village Water &amp; Solar Literacy Hubs</li>
+                <li>Artisan Fair-Trade Market Access in Port Moresby &amp; Alotau</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE HERITAGE GALLERY -->
+    <section id="gallery" class="section-warm">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <div class="section-title">
+              <h2>Cultural &amp; Community Gallery
+                <small>Explore living traditions, artisan craftsmanship, and community initiatives across Bweyowa</small>
+              </h2>
+            </div>
+
+            <!-- Working Filter Buttons (Explicit 'this' passed to prevent browser event bugs) -->
+            <div class="gallery-filter-btns" role="group" aria-label="Filter Heritage Gallery">
+              <button type="button" class="btn active" onclick="filterGallery('all', this)">All Archives</button>
+              <button type="button" class="btn" onclick="filterGallery('festivals', this)">Milamala &amp; Yam</button>
+              <button type="button" class="btn" onclick="filterGallery('maritime', this)">Kula &amp; Canoes</button>
+              <button type="button" class="btn" onclick="filterGallery('carving', this)">Woodcarving &amp; Arts</button>
+              <button type="button" class="btn" onclick="filterGallery('language', this)">Youth &amp; Language</button>
+              <button type="button" class="btn" onclick="filterGallery('livelihoods', this)">Community Livelihoods</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Grid Items -->
+        <div class="row" id="gallery-grid">
+          
+          <!-- Item 1: Milamala & Yam -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="festivals">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Milamala Festival</span>
+                <img src="images/milamala_yam.jpg" alt="Traditional Likou Yam Storehouse in Kiriwina" onerror="this.src='https://placehold.co/600x400/134e4a/ffffff?text=Likou+Yam+Storehouse'">
+              </div>
+              <div class="gallery-info">
+                <h4>Traditional Likou Yam Storehouses</h4>
+                <p>Celebrating agricultural abundance and communal reciprocity during the annual Milamala harvest season in Kiriwina.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Maritime & Kula -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="maritime">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Kula Voyaging</span>
+                <img src="images/masawa_canoe.jpg" alt="Carved Masawa Outrigger Canoe" onerror="this.src='https://placehold.co/600x400/b45309/ffffff?text=Masawa+Kula+Canoe'">
+              </div>
+              <div class="gallery-info">
+                <h4>Masawa Sea-Going Outrigger Canoes</h4>
+                <p>Intricately carved prow boards (lagimu and tabuya) guiding ceremonial Kula expeditions across the Solomon Sea.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Woodcarving -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="carving">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Artisan Craft</span>
+                <img src="images/woodcarving_guild.jpg" alt="Trobriand Master Woodcarvers" onerror="this.src='https://placehold.co/600x400/78350f/ffffff?text=Trobriand+Woodcarving'">
+              </div>
+              <div class="gallery-info">
+                <h4>Master Ebony Woodcarving Apprenticeships</h4>
+                <p>Connecting elder carvers from Boitalu and Omarakana with young artisans to sustain ancestral motifs and fair-trade income.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Youth & Language -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="language">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Oral Heritage</span>
+                <img src="images/kilivila_archive.jpg" alt="Kilivila Storytelling Session" onerror="this.src='https://placehold.co/600x400/0f766e/ffffff?text=Kilivila+Storytelling'">
+              </div>
+              <div class="gallery-info">
+                <h4>Kilivila Language &amp; Liliu Oral Archives</h4>
+                <p>Recording ancestral myths, genealogies, and traditional songs with village elders for elementary school curricula.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Community Livelihoods -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="livelihoods">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Women's Guild</span>
+                <img src="images/weaving_women.jpg" alt="Women Weaving Pandanus Mats and Doba" onerror="this.src='https://placehold.co/600x400/92400e/ffffff?text=Doba+%26+Weaving+Collective'">
+              </div>
+              <div class="gallery-info">
+                <h4>Women’s Doba &amp; Pandanus Weaving Collective</h4>
+                <p>Supporting women’s economic independence through traditional banana-leaf wealth bundles and woven pandanus crafts.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Festivals & Dance -->
+          <div class="col-md-4 col-sm-6 gallery-item" data-category="festivals">
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <span class="gallery-badge">Cultural Dance</span>
+                <img src="images/milamala_dance.jpg" alt="Traditional Kiriwina Sing-Sing Performance" onerror="this.src='https://placehold.co/600x400/115e59/ffffff?text=Milamala+Chant+%26+Dance'">
+              </div>
+              <div class="gallery-info">
+                <h4>Ceremonial Chants &amp; Drum Ensembles</h4>
+                <p>Inter-village cultural showcases celebrating traditional regalia, body painting, and rhythmic kundu drumming.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS & INITIATIVES OVERVIEW -->
+    <section id="programs">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-title">
+              <h2>Programs &amp; Initiatives
+                <small>Bridging cultural preservation with sustainable rural development</small>
+              </h2>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-4 col-sm-6">
+                <div class="program-card">
+                  <div class="program-image">
+                    <img src="https://placehold.co/600x400/134e4a/fde68a?text=Cultural+Heritage+Centers" alt="Village Cultural Centers">
+                  </div>
+                  <div class="program-detail">
+                    <h4>Village Cultural Resource Centers</h4>
+                    <p>Establishing community-managed heritage houses in Kiriwina to safeguard artifacts, audio recordings, and historical texts.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 col-sm-6">
+                <div class="program-card">
+                  <div class="program-image">
+                    <img src="https://placehold.co/600x400/b45309/ffffff?text=Artisan+Guild+Network" alt="Artisan Guild Network">
+                  </div>
+                  <div class="program-detail">
+                    <h4>Bweyowa Artisan Guild &amp; Fair Trade</h4>
+                    <p>Ethical sourcing and exhibition pathways linking Trobriand carvers and weavers directly with museums and collectors.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 col-sm-12">
+                <div class="program-card">
+                  <div class="program-image">
+                    <img src="https://placehold.co/600x400/0f766e/ffffff?text=Climate+%26+Food+Resilience" alt="Climate and Food Resilience">
+                  </div>
+                  <div class="program-detail">
+                    <h4>Island Ecology &amp; Food Security</h4>
+                    <p>Preserving heirloom yam varieties, rainwater catchment systems, and coastal mangrove protection across atoll communities.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="section-sand">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-title">
+              <h2>About Bweyowa Heritage Foundation Inc.
+                <small>Rooted in Bweyowa (Kiriwina), serving Milne Bay and the diaspora in Port Moresby</small>
+              </h2>
+            </div>
+            <div class="about-card">
+              <p>
+                <strong>Bweyowa Heritage Foundation Inc. (BHF)</strong> is a non-profit cultural preservation and community development organization dedicated to safeguarding the living heritage of the Trobriand Islands (historically known in local oral tradition as <em>Bweyowa</em>) in Milne Bay Province, Papua New Guinea.
+              </p>
+              <p>
+                Working closely with Paramount Chiefs, clan elders, village youth groups, and educators across Kiriwina, Vakuta, Kitava, and Kaileuna—as well as the Milne Bay diaspora in Alotau and Port Moresby—the Foundation ensures that ancestral knowledge systems, maritime navigation, and sustainable ecological practices thrive for generations to come.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS, WORKSHOPS & SUPPORT DETAILS -->
+    <section id="events">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-title">
+              <h2>Cultural Events &amp; Foundation Support
+                <small>Join our upcoming workshops or contribute to grassroots cultural preservation</small>
+              </h2>
+            </div>
+          </div>
+
+          <!-- Left Column: Support & Banking Details -->
+          <div class="col-md-6 col-sm-12">
+            <div class="alert alert-heritage">
+              <strong><i class="fa fa-calendar-check-o"></i> 2026 Cultural Calendar &amp; Artisan Fellowship Open</strong><br>
+              Community members, researchers, and partners are invited to register for upcoming workshops and cultural exchanges.
+            </div>
+            
+            <a href="#contact" class="btn btn-heritage-primary btn-block btn-lg smoothScroll" style="text-align:center; margin-bottom:20px;">
+              <i class="fa fa-handshake-o"></i> Partner or Register for a Workshop
+            </a>
+            
+            <div class="panel panel-heritage-accent">
+              <div class="panel-heading">
+                <strong><i class="fa fa-heart"></i> Direct Heritage Support &amp; Donations (PNG)</strong>
+              </div>
+              <div class="panel-body">
+                <p><strong>Account Name:</strong> Bweyowa Heritage Foundation Inc.</p>
+                <p><strong>Bank Name:</strong> Bank South Pacific (BSP) — Port Moresby</p>
+                <p><strong>Account Number:</strong> 7014 8923 41</p>
+                <p><strong>BSB / Swift Code:</strong> 088-294 / BOSPPGPM</p>
+                <small class="text-muted">All contributions directly fund youth carving apprenticeships, Kilivila language books, and village heritage centers.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Upcoming Cultural Events & Workshops Table -->
+          <div class="col-md-6 col-sm-12">
+            <div class="panel panel-heritage">
+              <div class="panel-heading">
+                <h4 style="margin:0; font-size:17px;"><i class="fa fa-compass"></i> Upcoming Cultural Events &amp; Workshops</h4>
+              </div>
+              <div class="panel-body">
+                <div class="table-responsive">
+                  <table class="table table-bordered table-striped">
+                    <thead>
+                      <tr>
+                        <th>Event / Workshop</th>
+                        <th>Location</th>
+                        <th>Dates</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Milamala Harvest &amp; Dance Showcase</strong></td>
+                        <td>Losuia, Kiriwina</td>
+                        <td>14 – 16 Aug</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Master Woodcarving &amp; Canoe Youth Lab</strong></td>
+                        <td>Boitalu Village</td>
+                        <td>05 – 12 Sep</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Kilivila Oral History Symposium</strong></td>
+                        <td>Alotau Cultural Hall</td>
+                        <td>22 – 24 Oct</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Bweyowa Artisan Exhibition &amp; Gala</strong></td>
+                        <td>Port Moresby (NCD)</td>
+                        <td>18 – 20 Nov</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="text-muted" style="font-size:13px; margin-bottom:0;">
+                  <i class="fa fa-info-circle"></i> Dates may adjust slightly in alignment with lunar cycles and customary village observances.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & BOARD TEAM -->
+    <section id="leadership" class="section-sand">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="section-title">
+              <h2>Board &amp; Cultural Leadership
+                <small>Dedicated stewards guiding Bweyowa Heritage Foundation Inc.</small>
+              </h2>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-4">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="images/chairman.jpg" alt="Chief Pulayasi Tokwaisopa" onerror="this.src='https://placehold.co/200x200/134e4a/fde68a?text=PT'">
+              </div>
+              <h4>Chief Pulayasi Tokwaisopa</h4>
+              <p class="team-role">Chairman &amp; Customary Patron</p>
+              <p class="team-bio">Senior cultural advisor and advocate for Kiriwina clan histories and sacred site stewardship.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-4">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="images/director.jpg" alt="Moana Kasaipwalova" onerror="this.src='https://placehold.co/200x200/b45309/ffffff?text=MK'">
+              </div>
+              <h4>Moana Kasaipwalova</h4>
+              <p class="team-role">Executive Director</p>
+              <p class="team-bio">Leads cultural documentation, artisan fair-trade partnerships, and regional development programs.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-4">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="images/coordinator.jpg" alt="Toby Gumalau" onerror="this.src='https://placehold.co/200x200/0f766e/ffffff?text=TG'">
+              </div>
+              <h4>Toby Gumalau</h4>
+              <p class="team-role">Programs &amp; Community Coordinator</p>
+              <p class="team-bio">Coordinates youth workshops, school language initiatives, and village outreach across Milne Bay.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER & CONTACT -->
+    <footer id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 col-sm-6">
+            <h4>Bweyowa Heritage Foundation Inc.</h4>
+            <p>Safeguarding the cultural identity, ancestral arts, Kilivila language, and island livelihoods of the Trobriand Islands and Milne Bay Province, Papua New Guinea.</p>
+          </div>
+          
+          <div class="col-md-4 col-sm-6">
+            <h4>Quick Navigation</h4>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#top" class="smoothScroll">Home</a></li>
+              <li><a href="#pillars" class="smoothScroll">Core Pillars</a></li>
+              <li><a href="#gallery" class="smoothScroll">Heritage Gallery</a></li>
+              <li><a href="#programs" class="smoothScroll">Programs &amp; Initiatives</a></li>
+              <li><a href="#events" class="smoothScroll">Events &amp; Support</a></li>
+            </ul>
+          </div>
+          
+          <div class="col-md-4 col-sm-12 contact-list">
+            <h4>Contact &amp; Field Offices</h4>
+            <p><i class="fa fa-phone"></i> Office Phone: +675 321 4890</p>
+            <p><i class="fa fa-mobile"></i> Field Mobile: +675 7245 8190</p>
+            <p><i class="fa fa-envelope"></i> Email: info@bweyowaheritage.org.pg</p>
+            <p><i class="fa fa-map-marker"></i> Losuia Station, Kiriwina Island (Milne Bay) &amp; Waigani, Port Moresby, PNG</p>
+          </div>
+        </div>
+        
+        <hr style="border-color:#44403c; margin-top:30px;">
+        
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <p style="margin-bottom:0; font-size:13px;">Copyright &copy; 2026 Bweyowa Heritage Foundation Inc. All Rights Reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS Dependencies -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <script>
+      // Smooth Scroll Logic & Mobile Menu Auto-Collapse
+      $(document).ready(function() {
+        $('.smoothScroll').on('click', function(e) {
+          var target = $(this.hash);
+          if (target.length) {
+            e.preventDefault();
+            $('html, body').animate({
+              scrollTop: target.offset().top - 70
+            }, 600);
+
+            // Collapse mobile navbar after clicking a link
+            if ($('.navbar-collapse').hasClass('in')) {
+              $('.navbar-collapse').collapse('hide');
+            }
+          }
+        });
+      });
+
+      // Filterable Heritage Gallery Functionality (Bug-Free with Explicit Button Element)
+      function filterGallery(category, btnElement) {
+        // Update Active Button State
+        $('.gallery-filter-btns .btn').removeClass('active');
+        if (btnElement) {
+          $(btnElement).addClass('active');
+        }
+
+        // Filter Gallery Cards Smoothly
+        if (category === 'all') {
+          $('.gallery-item').stop(true, true).fadeIn(350);
+        } else {
+          $('.gallery-item').hide();
+          $('.gallery-item[data-category="' + category + '"]').stop(true, true).fadeIn(350);
+        }
+      }
+    </script>
+
+  </body>
+</html>
